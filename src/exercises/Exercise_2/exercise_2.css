@@ -1,0 +1,34 @@
+#e2{
+  background-color: blueviolet;
+  padding: 30px;
+}
+
+#e2 .profile{
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+#e2 .profile-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(1, 1fr);
+  justify-items: center;
+}
+
+#e2 .profile-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+#e2 .profile-image {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+
+#e2  div.online{
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}

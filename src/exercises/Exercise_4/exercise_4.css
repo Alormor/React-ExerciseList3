@@ -1,0 +1,22 @@
+#e4{
+  background-color: darkorange;
+  padding: 30px;
+}
+
+#e4 button{
+  border-radius: 10px;
+  padding: 10px;
+  background-color: darkmagenta;
+  border-style: none;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  color: white;
+  cursor: pointer;
+}
+
+#e4 > #buttons{
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(1, 1fr);
+  gap: 5px;
+  margin-top: 10px;
+}
